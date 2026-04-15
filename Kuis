@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kuis Fisika Kelas 12 - Auto Nilai</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f0f0f0;
+      padding:20px;
+    }
+    .container{
+      max-width:800px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 0 10px rgba(0,0,0,0.2);
+    }
+    h1{
+      text-align:center;
+      margin-bottom:5px;
+    }
+    p{
+      text-align:center;
+      margin-top:0;
+      color:#444;
+    }
+    .question{
+      margin-top:15px;
+      padding:15px;
+      background:#fafafa;
+      border:1px solid #ddd;
+      border-radius:10px;
+    }
+    .question h3{
+      margin:0 0 10px 0;
+    }
+    label{
+      display:block;
+      margin:8px 0;
+      cursor:pointer;
+    }
+    input[type="text"]{
+      width:100%;
+      padding:10px;
+      border-radius:8px;
+      border:1px solid #ccc;
+      margin-top:10px;
+    }
+    button{
+      width:100%;
+      margin-top:20px;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#007bff;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+    }
+    button:hover{
+      background:#0056b3;
+    }
+    #result{
+      margin-top:20px;
+      padding:15px;
+      border-radius:10px;
+      display:none;
+    }
+    .good{
+      background:#e8ffe8;
+      border:1px solid #4caf50;
+    }
+    .bad{
+      background:#ffe8e8;
+      border:1px solid #f44336;
+    }
+    .medium{
+      background:#fff8e1;
+      border:1px solid #ff9800;
+    }
+    .answerKey{
+      margin-top:15px;
+      padding:10px;
+      background:#f9f9f9;
+      border-radius:8px;
+      border:1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Kuis Fisika SMA Kelas 12</h1>
+    <p>Auto nilai + hasil langsung keluar</p>
+
+    <div class="question">
+      <h3>Nama Lengkap</h3>
+      <input type="text" id="nama" placeholder="Masukkan nama kamu..." required>
+    </div>
+
+    <form id="quizForm">
+
+      <div class="question">
+        <h3>1. Hukum Coulomb dinyatakan dengan rumus...</h3>
+        <label><input type="radio" name="q1" value="A"> A. F = m.a</label>
+        <label><input type="radio" name="q1" value="B"> B. F = k(q1 q2 / r²)</label>
+        <label><input type="radio" name="q1" value="C"> C. V = I.R</label>
+        <label><input type="radio" name="q1" value="D"> D. P = V.I</label>
+      </div>
+
+      <div class="question">
+        <h3>2. Satuan medan listrik adalah...</h3>
+        <label><input type="radio" name="q2" value="A"> A. Joule</label>
+        <label><input type="radio" name="q2" value="B"> B. Volt</label>
+        <label><input type="radio" name="q2" value="C"> C. Newton/Coulomb</label>
+        <label><input type="radio" name="q2" value="D"> D. Watt</label>
+      </div>
+
+      <div class="question">
+        <h3>3. Jika R1=2Ω dan R2=4Ω disusun seri, maka R total adalah...</h3>
+        <label><input type="radio" name="q3" value="A"> A. 2Ω</label>
+        <label><input type="radio" name="q3" value="B"> B. 4Ω</label>
+        <label><input type="radio" name="q3" value="C"> C. 6Ω</label>
+        <label><input type="radio" name="q3" value="D"> D. 8Ω</label>
+      </div>
+
+      <div class="question">
+        <h3>4. Hukum Ohm menyatakan bahwa...</h3>
+        <label><input type="radio" name="q4" value="A"> A. V = I.R</label>
+        <label><input type="radio" name="q4" value="B"> B. F = m.a</label>
+        <label><input type="radio" name="q4" value="C"> C. E = h.f</label>
+        <label><input type="radio" name="q4" value="D"> D. c = λ.f</label>
+      </div>
+
+      <div class="question">
+        <h3>5. Rumus daya listrik adalah...</h3>
+        <label><input type="radio" name="q5" value="A"> A. P = V.I</label>
+        <label><input type="radio" name="q5" value="B"> B. P = m.g</label>
+        <label><input type="radio" name="q5" value="C"> C. P = F/A</label>
+        <label><input type="radio" name="q5" value="D"> D. P = k(q/r)</label>
+      </div>
+
+      <div class="question">
+        <h3>6. Hukum Faraday tentang induksi elektromagnetik adalah...</h3>
+        <label><input type="radio" name="q6" value="A"> A. ε = -N(ΔΦ/Δt)</label>
+        <label><input type="radio" name="q6" value="B"> B. V = I.R</label>
+        <label><input type="radio" name="q6" value="C"> C. F = k(q1q2/r²)</label>
+        <label><input type="radio" name="q6" value="D"> D. E = m.c²</label>
+      </div>
+
+      <div class="question">
+        <h3>7. Kecepatan gelombang elektromagnetik di ruang hampa adalah...</h3>
+        <label><input type="radio" name="q7" value="A"> A. 3×10⁶ m/s</label>
+        <label><input type="radio" name="q7" value="B"> B. 3×10⁷ m/s</label>
+        <label><input type="radio" name="q7" value="C"> C. 3×10⁸ m/s</label>
+        <label><input type="radio" name="q7" value="D"> D. 3×10⁹ m/s</label>
+      </div>
+
+      <div class="question">
+        <h3>8. Rumus hubungan panjang gelombang dan frekuensi adalah...</h3>
+        <label><input type="radio" name="q8" value="A"> A. c = λ.f</label>
+        <label><input type="radio" name="q8" value="B"> B. F = m.a</label>
+        <label><input type="radio" name="q8" value="C"> C. P = V.I</label>
+        <label><input type="radio" name="q8" value="D"> D. V = k(q/r)</label>
+      </div>
+
+      <div class="question">
+        <h3>9. Energi foton dinyatakan dengan rumus...</h3>
+        <label><input type="radio" name="q9" value="A"> A. E = h.f</label>
+        <label><input type="radio" name="q9" value="B"> B. E = m.g.h</label>
+        <label><input type="radio" name="q9" value="C"> C. E = F.s</label>
+        <label><input type="radio" name="q9" value="D"> D. E = I.R</label>
+      </div>
+
+      <div class="question">
+        <h3>10. Rumus peluruhan radioaktif adalah...</h3>
+        <label><input type="radio" name="q10" value="A"> A. N = N0(1/2)^(t/T)</label>
+        <label><input type="radio" name="q10" value="B"> B. V = I.R</label>
+        <label><input type="radio" name="q10" value="C"> C. F = m.a</label>
+        <label><input type="radio" name="q10" value="D"> D. P = V.I</label>
+      </div>
+
+      <button type="submit">Selesai & Lihat Nilai</button>
+    </form>
+
+    <div id="result"></div>
+
+  </div>
+
+  <script>
+    document.getElementById("quizForm").addEventListener("submit", function(e){
+      e.preventDefault();
+
+      let nama = document.getElementById("nama").value.trim();
+      if(nama === ""){
+        alert("Nama wajib diisi!");
+        return;
+      }
+
+      const kunci = {
+        q1:"B",
+        q2:"C",
+        q3:"C",
+        q4:"A",
+        q5:"A",
+        q6:"A",
+        q7:"C",
+        q8:"A",
+        q9:"A",
+        q10:"A"
+      };
+
+      let score = 0;
+      let totalSoal = 10;
+      let salah = [];
+
+      for(let i=1;i<=totalSoal;i++){
+        let jawaban = document.querySelector('input[name="q'+i+'"]:checked');
+        if(jawaban){
+          if(jawaban.value === kunci["q"+i]){
+            score++;
+          } else {
+            salah.push(i);
+          }
+        } else {
+          salah.push(i);
+        }
+      }
+
+      let nilai = (score/totalSoal)*100;
+      let kesimpulan = "";
+      let kelasResult = "";
+
+      if(nilai >= 80){
+        kesimpulan = "Bagus! Kamu sangat siap menghadapi ujian Fisika kelas 12.";
+        kelasResult = "good";
+      } else if(nilai >= 60){
+        kesimpulan = "Cukup baik, tapi kamu perlu lebih banyak latihan soal.";
+        kelasResult = "medium";
+      } else {
+        kesimpulan = "Nilaimu masih rendah. Disarankan belajar konsep dasar dan latihan rutin.";
+        kelasResult = "bad";
+      }
+
+      let resultDiv = document.getElementById("result");
+      resultDiv.style.display = "block";
+      resultDiv.className = kelasResult;
+
+      resultDiv.innerHTML = `
+        <h2>Hasil Kuis</h2>
+        <p><b>Nama:</b> ${nama}</p>
+        <p><b>Jawaban Benar:</b> ${score} dari ${totalSoal}</p>
+        <p><b>Nilai:</b> ${nilai}</p>
+        <p><b>Kesimpulan:</b> ${kesimpulan}</p>
+        <div class="answerKey">
+          <h3>Kunci Jawaban</h3>
+          <p>1=B, 2=C, 3=C, 4=A, 5=A, 6=A, 7=C, 8=A, 9=A, 10=A</p>
+          <p><b>Soal yang salah / kosong:</b> ${salah.length > 0 ? salah.join(", ") : "Tidak ada"}</p>
+        </div>
+      `;
+    });
+  </script>
+
+</body>
+</html>
